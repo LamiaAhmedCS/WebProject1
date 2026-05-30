@@ -32,9 +32,9 @@ document.addEventListener("DOMContentLoaded", function () {
       button.classList.toggle("liked");
 
       if (button.classList.contains("liked")) {
-        button.textContent = "❤";
+        button.textContent = "♥";
       } else {
-        button.textContent = "❤";
+        button.textContent = "♥";
       }
     });
   });
