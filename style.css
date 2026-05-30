@@ -230,23 +230,33 @@ body {
 .like-btn {
   background: none;
   border: none;
-  font-size: 28px;
   cursor: pointer;
+  padding: 0;
+  width: 35px;
+  height: 35px;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.like-btn::before {
+  content: "\2764\FE0E";
+  font-size: 34px;
   color: #dbdbdb;
+  font-family: Arial, sans-serif;
+  display: inline-block;
   transition: 0.3s;
 }
 
-.like-btn:hover {
+.like-btn:hover::before {
   transform: scale(1.2);
 }
 
-.like-btn.liked {
-  color: rgb(23, 92, 21);
-   text-shadow: 0 0 8px #e3f4e5,
+.like-btn.liked::before {
+  color: #175c15;
+  text-shadow: 0 0 8px #e3f4e5,
                0 0 15px #dfefe1,
                0 0 25px #d9e7db;
 }
-
 .Packages-container {
   text-align: left;
   display: flex;

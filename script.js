@@ -23,7 +23,7 @@ if (exploreBtn && exploreLink) {
     });
 }
 
-/* like button */
+/* like button 
 document.addEventListener("DOMContentLoaded", function () {
   const likeButtons = document.querySelectorAll(".like-btn");
 
@@ -36,6 +36,17 @@ document.addEventListener("DOMContentLoaded", function () {
       } else {
         button.textContent = "♥";
       }
+    });
+  });
+}); */
+
+/* like button */
+document.addEventListener("DOMContentLoaded", function () {
+  const likeButtons = document.querySelectorAll(".like-btn");
+
+  likeButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      button.classList.toggle("liked");
     });
   });
 });
