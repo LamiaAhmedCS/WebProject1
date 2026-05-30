@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+  <div class="logo">
+   <img src="img/logoEcoSaudi.png" alt="logoEcoSaudi"> 
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Packages.html">Packages</a></li>
+    <li><a href="Comparison.html">Comparison</a></li>
+    <li><a href="Gallery.html">Gallery</a></li>
+    <li><a style="color: #285d35;" href="Booking.html">Booking</a></li>
+    <li><a href="Contact.html">Contact</a></li>
+  </ul>
+ 
+</nav>
+ <div class="navbar-spacer"></div>
+ <div class="form-container">
+    <h1>Book Your Trip</h1>
+    <p>Fill in your details and we'll handle the rest</p>
+
+    <form id="bookingForm" action="submit_booking.php" method="post">
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="your Name" required><br><br>
+
+        <label for="email">Email:</label> <br>
+        <input type="email" id="email" name="email" placeholder="you@email.com" required><br><br>
+        
+        <label for="phone">Phone:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="+966 5x xxx xxxx" required><br><br>
+
+        <label for="Travelers">Travelers:</label><br>
+        <input type="number" min="1" max="10" id="Travelers" name="Travelers" placeholder="1" required><br><br>
+        
+
+        <label for="Fromdate">from:</label>
+        <input type="date" id="Fromdate" name="Fromdate" required>
+
+        <label for="Todate">to:</label>
+        <input type="date" id="Todate" name="Todate" required><br><br>
+         
+          <label for="destination">Destination:</label><br>
+        <select id="destination" name="destination" required>
+          <option value="">Choose your destination</option>
+          <option value="farasan">Farasan Island</option>
+          <option value="asir">Asir Region</option>
+          <option value="alula">AlUla</option>
+          <option value="redsea">RedSea</option>
+          </select>
+
+       <p id="priceMessage" class="price-message"></p>
+          <br><br>
+
+        <input class="btn-primary" type="submit" value="Submit Booking">
+
+        <p id="bookingMessage" class="SubmitMessage"></p>
+    </form>
+ </div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-title">
+      <h3>EcoSaudi</h3>
+      <p>Sustainable travel experiences acrossSaudi Arabia,Explore nature </p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Links</h4>
+      <a href="index.html">Home</a><br>
+      <a href="Packages.html">Packages</a><br>
+      <a href="Gallery.html">Gallery</a><br>
+      <a href="Booking.html">Booking</a><br>
+      <a href="Contact.html">Contact</a><br>
+      <a href="Comparison.html">Comparison</a><br>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p> 0500000000</p>
+      <p>info@ecoSaudi.com</p>
+      <p>King Fahad Road,Riyadh,Saudi Arabia</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 EcoSaudi</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

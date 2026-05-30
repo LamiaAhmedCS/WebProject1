@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+  <div class="logo">
+   <img src="img/logoEcoSaudi.png" alt="logoEcoSaudi"> 
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Packages.html">Packages</a></li>
+    <li><a href="Comparison.html">Comparison</a></li>
+    <li><a href="Gallery.html">Gallery</a></li>
+    <li><a href="Booking.html">Booking</a></li>
+    <li><a style="color: #285d35;" href="Contact.html">Contact</a></li>
+  </ul>
+ 
+</nav>
+ <div class="navbar-spacer"></div>
+ <div class="form-container">
+    <h1>Contact Us</h1>
+    <p>we'd love to hear from you</p>
+<form id="ContactForm" action="submit_contact.php" method="post" novalidate>
+     <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="your name" required><br><br>
+    <label for="email">Email:</label> <br>
+        <input type="email" id="email" name="email" placeholder="you@email.com" required><br><br>
+    <label for="message">Message:</label><br>
+        <textarea id="message" name="message" placeholder="Write your message here..." required></textarea><br><br>
+    <input class="btn-primary" type="submit" value="Send Message">
+     <p id="ContactMessage" class="SubmitMessage"></p>
+    </form>
+ </div>
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-title">
+      <h3>EcoSaudi</h3>
+      <p>Sustainable travel experiences acrossSaudi Arabia,Explore nature </p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Links</h4>
+      <a href="index.html">Home</a><br>
+      <a href="Packages.html">Packages</a><br>
+      <a href="Gallery.html">Gallery</a><br>
+       <a href="Booking.html">Booking</a><br>
+       <a href="Contact.html">Contact</a><br>
+       <a href="Comparison.html">Comparison</a><br>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p> 0500000000</p>
+      <p>info@ecoSaudi.com</p>
+      <p>King Fahad Road,Riyadh,Saudi Arabia</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 EcoSaudi</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
