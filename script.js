@@ -23,22 +23,7 @@ if (exploreBtn && exploreLink) {
     });
 }
 
-/* like button 
-document.addEventListener("DOMContentLoaded", function () {
-  const likeButtons = document.querySelectorAll(".like-btn");
 
-  likeButtons.forEach(function (button) {
-    button.addEventListener("click", function () {
-      button.classList.toggle("liked");
-
-      if (button.classList.contains("liked")) {
-        button.textContent = "♥";
-      } else {
-        button.textContent = "♥";
-      }
-    });
-  });
-}); */
 
 /* like button */
 document.addEventListener("DOMContentLoaded", function () {
